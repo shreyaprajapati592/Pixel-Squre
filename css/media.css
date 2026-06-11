@@ -1,0 +1,958 @@
+@media screen and (max-width: 1920px) {}
+
+@media screen and (max-width: 1800px) {}
+
+@media screen and (max-width: 1700px) {}
+
+@media screen and (max-width: 1600px) {
+    .hero-banner-containt-top-right {
+        width: 48%;
+    }
+
+    .padding-both-one-fifty {
+        padding: 140px 0px;
+    }
+}
+
+@media screen and (max-width: 1440px) {
+
+    h1,
+    .title-h1 {
+        font-size: 86px;
+    }
+
+    .hero-banner-containt-top-right {
+        width: 54%;
+    }
+
+    .hero-banner-main {
+        padding-top: 220px;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 130px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 56px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 130px 0px;
+    }
+
+    .faq-main-containt {
+        gap: 65px;
+    }
+
+    .footer-main {
+        padding-top: 60px;
+        padding-bottom: 80px;
+    }
+
+    .reviews {
+        gap: 30px;
+        padding: 25px;
+    }
+
+    .header-main {
+        padding: 16px 24px;
+    }
+
+    .navbar-links a {
+        padding: 10px 20px;
+    }
+
+    .about-us-containt-bottom {
+        gap: 30px;
+    }
+
+    .our-service-main {
+        gap: 70px;
+    }
+
+    .about-us-card:nth-child(4) {
+        min-height: 440px;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .cards {
+        padding: 25px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 24px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 46px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 36px;
+        line-height: 90px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 120px 0px;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 115px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 100px 0px;
+    }
+
+    .navbar-links {
+        gap: 25px;
+    }
+
+    .hero-banner-main {
+        padding-top: 200px;
+        gap: 50px;
+    }
+
+    .hero-banner-containt-top-right {
+        width: 57%;
+    }
+
+    .hero-banner-containt-top {
+        gap: 100px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 82px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 52px;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .header-main {
+        padding: 14px 20px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 78px;
+    }
+
+    .navbar-links {
+        gap: 20px;
+    }
+
+    .navbar-links a {
+        padding: 10px 16px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 25px;
+    }
+
+    .container {
+        padding: 0px 45px;
+    }
+
+    .btn {
+        border-radius: 80px;
+        padding: 12px 25px;
+    }
+
+    .about-us-card:nth-child(4) {
+        min-height: 400px;
+    }
+
+    .hero-banner-containt-top {
+        gap: 75px;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 100px;
+    }
+
+    .about-us-containt-bottom {
+        gap: 20px;
+    }
+
+    .cards p {
+        font-size: 20px;
+        line-height: 25px;
+    }
+
+    .cards {
+        padding: 20px;
+    }
+
+    .our-service-containt-right {
+        padding: 30px;
+    }
+
+    .our-team-containt-top {
+        gap: 60px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 41px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 34px;
+        line-height: 75px;
+    }
+
+    .testimonial-main-containt-top {
+        gap: 103px;
+    }
+
+    .reviews {
+        padding: 20px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 90px 0px;
+    }
+
+    .contact-us-main {
+        gap: 40px;
+    }
+
+    .footer-right-containt {
+        gap: 80px;
+    }
+
+    .footer-left-containt {
+        width: 55%;
+        gap: 25px;
+    }
+
+    .our-team-img-containt {
+        border-radius: 20px;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .our-team-containt-bottom {
+        gap: 30px;
+    }
+
+    .success-story-containt-bottom {
+        gap: 30px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 48px;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    .navbar-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        flex-direction: column;
+        width: 100%;
+        height: 110vh;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        opacity: 0;
+        pointer-events: none;
+        z-index: 999;
+        transition: all 0.4s ease;
+        transform: translateX(100%);
+    }
+
+    .navbar-menu.active {
+        opacity: 1;
+        pointer-events: auto;
+        display: flex;
+        overflow: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 60px;
+        background: var(--blue);
+        z-index: 1;
+        transform: translateX(0);
+    }
+
+    .navbar-menu li a {
+        color: white;
+    }
+
+    .header-logo a {
+        position: relative;
+        z-index: 2;
+    }
+
+    .navbar-links a {
+        font-size: 18px;
+        line-height: 20px;
+    }
+
+    .navbar-menu ul {
+        flex-direction: column;
+        gap: 30px;
+        margin: 0px auto;
+        align-items: flex-start;
+    }
+
+    .no-scroll .hamburger span:after {
+        transform: rotate(-45deg);
+        top: -1px;
+        background: var(--white);
+    }
+
+    .no-scroll .header-logo .color-logo {
+        display: none;
+    }
+
+    .no-scroll .hamburger-logo {
+        display: flex;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger span {
+        display: block;
+        height: 2px;
+        background-color: white;
+        border-radius: 2px;
+        transition: 0.4s ease;
+    }
+
+    .no-scroll .hamburger span {
+        background-color: white;
+    }
+
+    .header-logo {
+        width: 8%;
+    }
+
+    .hero-banner-containt-top {
+        gap: 50px;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .hero-banner-containt-top-right {
+        width: 100%;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 74px;
+        line-height: 80px;
+    }
+
+    .container {
+        padding: 0px 40px;
+    }
+
+    .about-us-containt-bottom {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .our-service-main {
+        gap: 60px;
+        flex-direction: column;
+    }
+
+    .heading-h4.active svg {
+        transform: rotate(90deg);
+    }
+
+    .heading-h4 svg {
+        transform: rotate(90deg);
+    }
+
+    .about-us-card:nth-child(4) {
+        min-height: 360px;
+    }
+
+    .our-service-containt-right {
+        width: 100%;
+    }
+
+    .our-team-containt-top {
+        gap: 30px;
+        flex-direction: column;
+    }
+
+    .our-team-containt-top .heading-containt-top {
+        width: 100%;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 42px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 30px;
+        line-height: 60px;
+    }
+
+    .web-links,
+    .social-link,
+    .success-story-img-heading {
+        gap: 10px;
+    }
+
+    .success-story-img-containt {
+        gap: 15px;
+    }
+
+    .success-story-containt-bottom {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .success-story-main {
+        gap: 40px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 36px;
+        line-height: 45px;
+    }
+
+    .testimonial-main-containt-top {
+        gap: 40px;
+        flex-direction: column;
+    }
+
+    .testimonial-main-containt-top .heading-containt-top {
+        width: 100%;
+    }
+
+    .our-team-containt-main,
+    .testimonial-main-containt {
+        gap: 45px;
+    }
+
+    .faq-main-containt {
+        gap: 50px;
+        flex-direction: column;
+    }
+
+    .faq-main-containt .heading-containt-top {
+        width: 100%;
+    }
+
+    .heading-containt-top {
+        gap: 10px;
+    }
+
+    .contact-us-containt-top {
+        gap: 20px;
+    }
+
+    .footer-main {
+        padding-top: 50px;
+        padding-bottom: 65px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 50px;
+    }
+
+    .footer-left-containt {
+        width: 100%;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 75px;
+    }
+
+    .our-team-containt-bottom {
+        gap: 20px;
+    }
+
+    .our-service-containt-left {
+        gap: 50px;
+    }
+
+    .heading-h4 {
+        padding-bottom: 30px;
+        padding-top: 25px;
+    }
+
+    .hero-banner-main {
+        padding-top: 170px;
+    }
+
+    .testimonial-main-containt-middle {
+        gap: 45px;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .hero-banner-main {
+        padding-top: 155px;
+        gap: 40px;
+    }
+
+    .hero-banner-containt-top {
+        gap: 30px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 70px;
+        line-height: 75px;
+    }
+
+    .container {
+        padding: 0px 35px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 34px;
+    }
+
+    .about-us-containt-bottom {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 22px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 80px 0px;
+    }
+
+    .our-team-containt-bottom {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 26px;
+        line-height: 55px;
+    }
+
+    .arrow-prev,
+    .arrow-next {
+        width: 55px;
+        height: 55px;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 65px;
+        padding-bottom: 45px;
+    }
+
+    .heading-h6 {
+        padding: 10px 20px;
+    }
+
+    .reviews {
+        gap: 19px;
+    }
+
+    .testimonial-main-containt-bottom {
+        gap: 40px;
+    }
+
+    .web-links li a {
+        line-height: 20px;
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+
+    h1,
+    .title-h1 {
+        font-size: 66px;
+        line-height: 70px;
+    }
+
+    h6,
+    .title-h6 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .hero-banner-containt-top {
+        gap: 20px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 0px 30px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 38px;
+    }
+
+    .cards p {
+        font-size: 18px;
+    }
+
+    .heading-h4 {
+        padding-bottom: 25px;
+        padding-top: 20px;
+    }
+
+    .heading-h4 svg {
+        width: 25px;
+        height: 23px;
+    }
+
+    .our-team-containt-top {
+        gap: 20px;
+    }
+
+    .our-team-containt-bottom {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-us-card:nth-child(4) {
+        min-height: 300px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 70px 0px;
+    }
+
+    .testimonial-main-containt-top {
+        gap: 30px;
+    }
+
+    .arrow-prev,
+    .arrow-next {
+        width: 45px;
+        height: 45px;
+    }
+
+    .testimonial-arrow {
+        gap: 20px;
+    }
+
+    .faq-main-containt .title-h5 {
+        line-height: 25px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 20px;
+    }
+
+    .faq-containt h5::before {
+        top: 5px;
+        width: 30px;
+        height: 30px;
+    }
+
+    .faq-containt {
+        padding: 18px;
+    }
+
+    .padding-top-one-fifty {
+        padding-top: 55px;
+        padding-bottom: 35px;
+    }
+
+    .footer-main {
+        padding-top: 40px;
+        padding-bottom: 55px;
+        gap: 40px;
+    }
+
+    .copyright-section {
+        padding: 12px 0px;
+    }
+
+    .header-main {
+        padding: 10px 16px;
+    }
+
+    .header-logo {
+        width: 10%;
+    }
+
+    .navbar-menu ul {
+        gap: 20px;
+    }
+
+    .our-team-containt-main,
+    .testimonial-main-containt {
+        gap: 35px;
+    }
+
+    .contact-us-containt-top {
+        gap: 10px;
+        padding: 0px 40px;
+    }
+
+    .contact-us-main {
+        gap: 30px;
+        border-radius: 40px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .hamburger {
+        height: 16px;
+        width: 25px;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(-7px, 4px);
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -17px);
+    }
+
+    .hero-banner-main {
+        padding-top: 140px;
+    }
+
+    .reviews>p {
+        font-size: 16px;
+        line-height: 23px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 62px;
+    }
+
+    h3,
+    .title-h3 {
+        font-size: 27px;
+        line-height: 35px;
+    }
+
+    .testimonial-main-containt-middle {
+        gap: 35px;
+    }
+
+    h2,
+    .title-h2 {
+        font-size: 34px;
+    }
+
+    .our-service-containt-left {
+        gap: 40px;
+    }
+
+    .our-service-containt-right {
+        padding: 24px;
+    }
+
+    h4,
+    .title-h4 {
+        font-size: 22px;
+        line-height: 45px;
+    }
+
+    .success-story-main {
+        gap: 30px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 60px 0px;
+    }
+
+    .container {
+        padding: 0px 25px;
+    }
+
+    .arrow-prev,
+    .arrow-next {
+        width: 40px;
+        height: 40px;
+    }
+
+    .faq-main-containt {
+        gap: 40px;
+    }
+
+    h6,
+    .title-h6 {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .copyright-section p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .about-us-containt-top {
+        gap: 15px;
+    }
+
+    .contact-us-containt-top {
+        padding: 0px 30px;
+    }
+
+    .faq-containt-right {
+        gap: 10px;
+    }
+
+    .hero-banner-containt-top-right {
+        gap: 20px;
+    }
+
+    .footer-main {
+        gap: 30px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .container {
+        padding: 0px 20px;
+    }
+
+    h1,
+    .title-h1 {
+        font-size: 58px;
+        line-height: 65px;
+    }
+
+    .btn {
+        font-size: 16px;
+    }
+
+    .our-service-containt-right {
+        padding: 20px;
+    }
+
+    .heading-h4 {
+        padding-bottom: 20px;
+        padding-top: 15px;
+    }
+
+    .heading-h4 svg {
+        width: 20px;
+        height: 18px;
+    }
+
+    .padding-both-one-fifty {
+        padding: 50px 0px;
+    }
+
+    .testimonial-arrow {
+        gap: 15px;
+    }
+
+    .about-us-card:nth-child(4) {
+        min-height: 250px;
+    }
+
+    .cards {
+        padding: 15px;
+    }
+
+    .hero-banner-main {
+        padding-top: 120px;
+        gap: 30px;
+    }
+
+    .about-us-containt-bottom,
+    .testimonial-main-containt-top,
+    .heading-containt-top-right {
+        gap: 15px;
+    }
+
+    .testimonial-main-containt-bottom,
+    .our-team-containt-main,
+    .testimonial-main-containt,
+    .testimonial-main-containt-middle {
+        gap: 25px;
+    }
+
+    .contact-us-containt-top {
+        padding: 0px 20px;
+    }
+
+    h5,
+    .title-h5 {
+        font-size: 18px;
+    }
+
+    .faq-main-containt .title-h5 {
+        padding-right: 30px;
+    }
+
+    .faq-containt h5::before,.faq-containt h5::after {
+        top: 0px;
+        width: 25px;
+        height: 25px;
+    }
+
+    .header-logo {
+        width: 12%;
+    }
+
+    .our-service-containt-left {
+        gap: 20px;
+    }
+
+    .our-service-main {
+        gap: 40px;
+    }
+
+    .our-team-containt-top {
+        gap: 10px;
+    }
+
+    .faq-main-containt {
+        gap: 25px;
+    }
+
+    .hero-banner-containt-top {
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 374px) {}
